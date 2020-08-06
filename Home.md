@@ -7,5 +7,7 @@ We recommend that you start by reading the [[Overview]] page, that should give y
 
 Having done that move on to the [[Tests]] page to understand the design and thoughts behind our tests.
 
+Feel free to dig into [[Development practices]] for an overview on how we developed the software on a human base.
+
 # Any question?
 Feel free to ask us anything or invite us to a developer interview. Use any of the following e-mail adresses.
