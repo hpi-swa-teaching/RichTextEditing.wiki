@@ -40,10 +40,10 @@ This magic class is responsible for storing `RichTextDocuments` right in your Sq
 As the name suggests it is a strategy pattern focused on exporting a `RichTextDocument`. It provides a simple, yet effective, interface that can be easily overwritten by subclasses to define new document exporters.
 
 ### `RichTextStructureTemplate`
-Yet another container, just storing predefined sets of `TextStructures`. Nothing special.
+Yet another container, just storing predefined sets of `RichTextStructures`. Nothing special.
 
 ### `RichTextExtendability`
-A very simple class, defined to store, whether a `TextStructure` applied on text will continue to be applied to text that is written after the styled text. More specific, if you select a portion of your text, apply a structure to it and place your cursor after the marked text, and finally write new text, it will determine whether or not the applied structure will also be applied on your newly written text. All defined structures default to `yes`.
+A very simple class, defined to store, whether a `RichTextStructure` applied on text will continue to be applied to text that is written after the styled text. More specific, if you select a portion of your text, apply a structure to it and place your cursor after the marked text, and finally write new text, it will determine whether or not the applied structure will also be applied on your newly written text. All defined structures default to `yes`.
 
 ### `RichTextHelp`
 This represents SquidWords help browser. When clicking the `Help` button in SquidWord, this it what will open up.
