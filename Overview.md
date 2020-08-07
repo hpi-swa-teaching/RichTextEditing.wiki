@@ -10,7 +10,7 @@ The project consists of the following packages:
 
 # How the gears move
 This class diagram shows the connections of the projects classes and their connection to Squeaks.
-![class diagram](https://github.com/hpi-swa-teaching/RichTextEditing/blob/dev/Klassendiagramm_SoSe19.svg)
+![class diagram](https://github.com/hpi-swa-teaching/RichTextEditing/blob/dev/meta/ClassDiagram2020.svg)
 
 The following will briefly describe each class to give you a brief overview on the core functionalities. We tried to sort them by their relevance to give new developers some good points to start things like reverse engineering.
 
