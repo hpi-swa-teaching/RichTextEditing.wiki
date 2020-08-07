@@ -12,4 +12,4 @@ Having done that move on to the [[Tests]] page to understand the design and thou
 Feel free to dig into [[Development practices]] for an overview on how we developed the software on a human base.
 
 # Any question?
-Feel free to ask us anything or invite us to a developer interview. Use any of the following e-mail adresses.
+Feel free to ask us anything or invite us to a developer interview. Use any of the e-mail addresses you can find in the commit log.
