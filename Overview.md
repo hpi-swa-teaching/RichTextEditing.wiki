@@ -24,10 +24,10 @@ When writing text in SquidWord using the text morph, you interact with the `Rich
 ### `RichTextDocument`
 The whole content you write and the structures you create are stored in the `RichTextDocument`. It is a more or less a simple container for text and acts as an interface for text modification regarding text structures.
 
-### `TextStructure`
+### `RichTextStructure`
 The `TextStructure` inherits from the internal `TextAttribute` class and follows the **Composite** pattern. It is the main component that you use in SquidWord to structure your text. Every `TextStructure` can be applied on `Text` and modifies its structure as you defined it e.g. in the `RichTextStructureEditor`. It also uses the Null Object pattern.
 
-### `DocumentReadStream`
+### `RichTextDocumentReadStream`
 This class introduces a new way of working with your `RichTextDocument`. You open it like any other stream but on a `RichTextDocument`. It then provides functionalities to iteratively scan the text and retrieve information on e.g. when structures begin/end.
 
 ### `RichTextStructureEditor`
@@ -42,8 +42,8 @@ As the name suggests it is a strategy pattern focused on exporting a `RichTextDo
 ### `RichTextStructureTemplate`
 Yet another container, just storing predefined sets of `TextStructures`. Nothing special.
 
-### `TextExtendability`
+### `RichTextExtendability`
 A very simple class, defined to store, whether a `TextStructure` applied on text will continue to be applied to text that is written after the styled text. More specific, if you select a portion of your text, apply a structure to it and place your cursor after the marked text, and finally write new text, it will determine whether or not the applied structure will also be applied on your newly written text. All defined structures default to `yes`.
 
-### `SquidWordHelp`
+### `RichTextHelp`
 This represents SquidWords help browser. When clicking the `Help` button in SquidWord, this it what will open up.
